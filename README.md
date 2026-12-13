@@ -8,7 +8,7 @@ Terraform for a development Azure environment that is deployed and managed as in
 - **Application/site:** still under development; no finished site is currently being hosted.
 - **Deployment evidence:** the infrastructure pipeline runs Terraform plan and apply. A successful pipeline run is evidence that Terraform deployed the resources; the diagram below documents the deployed design, not a live site screenshot.
 
-## Architecture
+## Architecture deployed
 
 ![Azure three-tier infrastructure architecture](.assets/deployed.png)
 
