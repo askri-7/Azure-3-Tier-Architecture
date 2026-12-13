@@ -324,3 +324,111 @@ variable "db_name" {
 variable "entra_admin_name" {
   type = string
 }
+
+
+
+# ═══════════════════════════════════════════
+# APP CONFIGURATION (non-sensitive)
+# ═══════════════════════════════════════════
+
+
+
+variable "app_port" {
+  type    = number
+  default = 3000
+}
+
+
+
+# ═══════════════════════════════════════════
+# DATABASE (non-sensitive tuning)
+# ═══════════════════════════════════════════
+
+
+variable "db_host" {
+  type = string
+
+}
+variable "db_port" {
+  type = string
+
+}
+variable "db_user" {
+  type      = string
+  sensitive = true
+
+}
+
+variable "image_tag" {
+  type = string
+}
+
+# ═══════════════════════════════════════════
+# SECRETS (sensitive — never commit values)
+# ═══════════════════════════════════════════
+
+
+
+
+variable "admin_email" {
+  type      = string
+  sensitive = true
+}
+
+variable "admin_password" {
+  type      = string
+  sensitive = true
+}
+
+# ═══════════════════════════════════════════
+# OAUTH (public IDs + sensitive secrets)
+# ═══════════════════════════════════════════
+
+variable "github_client_id" {
+  type = string
+}
+
+
+
+variable "google_client_id" {
+  type = string
+}
+
+
+
+
+
+# ═══════════════════════════════════════════
+# APP REPO
+# ═══════════════════════════════════════════
+
+variable "app_repo_url" {
+  type = string
+
+}
+
+variable "app_branch" {
+  type = string
+
+}
+
+
+variable "domain_name" {
+  type = string
+
+}
+
+
+variable "smtp_host" {
+  type = string
+}
+variable "smtp_from" {
+  type = string
+
+}
+variable "smtp_port" {
+  type = number
+}
+variable "smtp_user" {
+  type = string
+}

@@ -1,4 +1,4 @@
-# Azure Three Tier Infrastructure
+# Azure Three-Tier Infrastructure
 
 Terraform infrastructure for a development Azure deployment with separate web, application, and database tiers.
 
